@@ -4,7 +4,20 @@
       "Bash(vercel --version)",
       "Bash(vercel whoami:*)",
       "Bash(vercel --prod --yes)",
-      "Bash(awk 'NR>=370 && NR<=380' /c/Users/yashp/history/index.html)"
+      "Bash(awk 'NR>=370 && NR<=380' /c/Users/yashp/history/index.html)",
+      "Bash(python -m http.server 8000)",
+      "WebFetch(domain:upload.wikimedia.org)",
+      "Bash(curl -s -o /dev/null -w \"Server status: %{http_code}\\\\n\" http://localhost:8000/)",
+      "Bash(curl -s -o /dev/null -w \"Server: %{http_code}\\\\n\" http://localhost:8000/)",
+      "Bash(curl -s -o /dev/null -w \"Julian Bond: %{http_code}\\\\n\" \"https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Julian_Bond_%2848591893556%29.jpg/400px-Julian_Bond_%2848591893556%29.jpg\")",
+      "Bash(curl -s -o /dev/null -w \"Charlottesville: %{http_code}\\\\n\" \"https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Charlottesville_%27Unite_the_Right%27_Rally_%2835780274914%29_crop.jpg/800px-Charlottesville_%27Unite_the_Right%27_Rally_%2835780274914%29_crop.jpg\")",
+      "Bash(curl -s -A \"Mozilla/5.0\" -o /dev/null -w \"Bond w/UA: %{http_code}\\\\n\" \"https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Julian_Bond_%2848591893556%29.jpg/400px-Julian_Bond_%2848591893556%29.jpg\")",
+      "Bash(curl -s -A \"Mozilla/5.0\" -o /dev/null -w \"Bond original: %{http_code}\\\\n\" \"https://upload.wikimedia.org/wikipedia/commons/1/15/Julian_Bond_%2848591893556%29.jpg\")",
+      "Bash(curl -s -A \"Mozilla/5.0\" -o /dev/null -w \"Char w/UA: %{http_code}\\\\n\" \"https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Charlottesville_%27Unite_the_Right%27_Rally_%2835780274914%29_crop.jpg/800px-Charlottesville_%27Unite_the_Right%27_Rally_%2835780274914%29_crop.jpg\")",
+      "Bash(curl -s -A \"Mozilla/5.0\" -o /dev/null -w \"Char original: %{http_code}\\\\n\" \"https://upload.wikimedia.org/wikipedia/commons/0/08/Charlottesville_%27Unite_the_Right%27_Rally_%2835780274914%29_crop.jpg\")",
+      "Bash(curl -sI -A \"Mozilla/5.0\" \"https://upload.wikimedia.org/wikipedia/commons/0/08/Charlottesville_%27Unite_the_Right%27_Rally_%2835780274914%29_crop.jpg\")",
+      "WebSearch",
+      "Bash(curl -s -A \"Mozilla/5.0\" -o /dev/null -w \"Bond 250px: %{http_code}\\\\n\" \"https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Julian_Bond_%2848591893556%29.jpg/250px-Julian_Bond_%2848591893556%29.jpg\")"
     ]
   }
 }
